@@ -1,7 +1,7 @@
 public class ArithmeticOperators {
     public static void main(String[] args) {
  
-        int a = 100, b = 15;
+        int a = 30, b = 15;
  
         int sum = a + b;
         int sub = a - b;
