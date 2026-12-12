@@ -4,7 +4,7 @@ public class RelationalOperators {
         int a = 10, b = 20 , c = 10;
  
  
-        System.out.println("***Resul");
+        System.out.println("a == ");
         System.out.println(");
         System.out.println("Substraction = " + sub);
         System.out.println("Multiplication = " + multy);
